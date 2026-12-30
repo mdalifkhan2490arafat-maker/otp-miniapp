@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>DEM NUMBER BOT — Leaderboard</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <div class="top-bar">
+      <button class="icon-btn" id="btn-close">✕</button>
+      <div class="bot-name">DR_DavilRaju_Bot</div>
+      <div class="top-actions">
+        <button class="icon-btn">📈</button>
+        <button class="icon-btn">💬</button>
+      </div>
+    </div>
+
+    <!-- Period Banner -->
+    <div class="banner" id="banner">
+      <div class="banner-left">
+        <span class="trophy">🏆</span>
+        <div>
+          <div class="banner-title" id="banner-title">All-Time Leaderboard <span class="live">● LIVE</span></div>
+          <div class="banner-sub" id="banner-sub">since the start</div>
+        </div>
+      </div>
+      <div class="banner-right">
+        <button class="icon-btn small">🔇</button>
+        <button class="icon-btn small">🔔</button>
+      </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab" data-period="today">Today</button>
+      <button class="tab" data-period="week">Weekly</button>
+      <button class="tab active" data-period="all">All-Time</button>
+    </div>
+
+    <!-- Content -->
+    <div class="content" id="content">
+      <!-- Podium will be injected here -->
+      <div class="podium" id="podium"></div>
+
+      <!-- Rank list -->
+      <div class="rank-list" id="rank-list"></div>
+
+      <!-- Empty state -->
+      <div class="empty" id="empty" style="display:none;">
+        <div class="empty-card">No OTP yet — be the first on the board!</div>
+        <div class="empty-sub">Rankings start at 0 OTP.</div>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="bottom-bar">
+      <div class="my-rank">
+        <span class="rank-label">RANK</span>
+        <div class="my-info">
+          <div class="avatar-sm" id="my-avatar">?</div>
+          <div>
+            <div class="my-name" id="my-name">You</div>
+            <div class="my-hint" id="my-hint">Get OTP to join the board 🚀</div>
+          </div>
+        </div>
+      </div>
+      <div class="my-otp">
+        <span class="otp-label">OTP</span>
+        <span class="otp-value" id="my-otp">0</span>
+        <button class="gift-btn">🎁</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
